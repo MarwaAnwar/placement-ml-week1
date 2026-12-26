@@ -31,7 +31,7 @@ def generate(seed=42):
 
     candidates, real_skills = [], []
     for i in range(1, 301):
-        skills = rng.sample(names, rng.randint(2, 6))
+        skills = rng.sample(names, rng.randint(1, 6))
         raw = [rng.choice(SKILLS[s]) for s in skills]
         years = rng.randint(0, 10)
         real_skills.append(set(skills))
